@@ -1,0 +1,42 @@
+# === Virtuele omgevingen ===
+myenv/
+env/
+.venv/
+
+# === Python cache / generated ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# === Datasets (te zwaar voor git) ===
+Trash Detection.v14i.coco/
+Trash Detection.v14iclean.coco/
+Trash Detection.v14i-zonder-pre.coco/
+GARBAGE CLASSIFICATION 3.v2-gc1.coco/
+selected_dataset/
+selected_dataset_V2/
+
+# === Model-weights & pretrained modellen (output) ===
+weights/
+met_tensorflow/pretrained_models/
+
+# === Training logs & tensorboard ===
+logs/
+runs/
+
+# === Externe/zware code, media & inference-folders ===
+met_pytorch/
+met_tensorflow/
+test_images/
+
+# === Overig ===
+training_code_voor_cloud.ipynb
+
+# === OS / editor ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+.claude
